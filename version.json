@@ -1,0 +1,6 @@
+{
+  "version": "3.1.0",
+  "asset": "dalgi-team-office.zip",
+  "sha256": "3db64652445b796ee969a98a5dad53d7ed78487b06c330f815b194707f5017a4",
+  "notes": "v3.1.0 — [12/27] 같은 날짜 태그는 회의 주제에서 제외 · 회의실 4~6명 말풍선/이름표 겹침 수정 · 사장실 간판·명패 '양효상님' · 티켓 하위 블록(has_children) 재귀 읽기 · GitHub Releases 자동 업데이트"
+}
