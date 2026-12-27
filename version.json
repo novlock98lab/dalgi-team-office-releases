@@ -1,6 +1,6 @@
 {
-  "version": "3.2.2",
+  "version": "3.2.3",
   "asset": "dalgi-team-office.zip",
-  "sha256": "3e95ffea4e48cc94c12aca79d4b7a0c2d3b47f5129a3d043078c1e423f9d5372",
-  "notes": "v3.2.2 — 노션 [신호] 달기-양효상님 대화 행 자동 연동: active(5분 유효) → 양효상님·달기 회의실 1:1 대화, working(10분 유효) → 달기가 팀장실 책상에서 피클 작업 중(타이머·말풍선), idle·만료 → 자동 복귀 · 수동 '대화 끝내기'는 그 시각 신호만 억제하고 더 새로운 신호가 오면 다시 ON · [신호] 행은 업무 카운트·보고·회의·boss.tickets·AI 자동실행에서 100% 제외"
+  "sha256": "35c65d7762e8f47b28e70b84a0871ab6310fcd54cef383cf1b1bba01d6ac2222",
+  "notes": "v3.2.3 — ① 노션 [신호] 행 결과 기록에 ack:<ISO시각>(또는 ack_all:<ISO시각> · 단독 ack | <ISO시각>)을 붙이면 달기가 양효상님께 피클 채팅으로 보고를 마친 것으로 보고 현재 미확인 보고를 전원 자동 확인 → 팀원 전원 침대 복귀 + 노션 상태 '완료' 자동 저장(같은 ack 시각은 재실행 않음 · office_state.json last_remote_ack_ts 영속 · 미확인 보고가 없을 때 온 ack 은 시각만 갱신) · ② 자동 업데이트·재시작 뒤 forbidden_token 해결: /api/status 의 비비밀 boot_id 가 바뀌거나 POST 가 403 forbidden_token 을 받으면 화면을 1회 자동 새로고침해 새 HTML·CSRF 토큰을 받음(토큰 자체는 GET API 로 내려주지 않음) · ③ 헤더 v3.2.3"
 }
